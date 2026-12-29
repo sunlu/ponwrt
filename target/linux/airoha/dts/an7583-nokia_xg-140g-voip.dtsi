@@ -17,6 +17,8 @@
 		airoha,scu = <&scuclk>;
 		airoha,chip-scu = <&chip_scu>;
 		airoha,scu-hir = <0xe>;
+		/* PEF32001 DXS highway: byte-swapped RX, sample-pair-swapped TX. */
+		airoha,pcm-big-endian;
 		status = "okay";
 	};
 
