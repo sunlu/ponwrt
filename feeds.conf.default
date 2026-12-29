@@ -7,4 +7,4 @@ src-git video https://github.com/openwrt/video.git
 # PonWrt 外置包
 src-git pon_drivers https://github.com/cc201008/openwrt-pon-drivers.git
 src-git pon_userspace https://github.com/pbs05/openwrt-pon-userspace.git
-src-git pon https://github.com/cc201008/pon.git
+src-git pon https://github.com/sunlu/pon.git
