@@ -195,10 +195,19 @@
 	pinctrl-0 = <&mdio_pins>;
 };
 
+/*
+ * Panel port order differs from the switch PHY numbering:
+ *   panel LAN1 (2.5G) -> gdm4 / EN8811H (PHY 0x0f)
+ *   panel LAN2        -> switch port 3 / PHY 0x0b
+ *   panel LAN3        -> switch port 2 / PHY 0x0a
+ *   panel LAN4        -> switch port 4 / PHY 0x0c
+ *
+ * The netdev labels and LED enumerators follow the panel silkscreen.
+ */
 &gsw_port2 {
 	status = "okay";
 
-	label = "lan2";
+	label = "lan3";
 };
 
 &gsw_phy2 {
@@ -219,14 +228,14 @@
 
 	color = <LED_COLOR_ID_GREEN>;
 	function = LED_FUNCTION_LAN;
-	function-enumerator = <2>;
+	function-enumerator = <3>;
 	active-low;
 };
 
 &gsw_port3 {
 	status = "okay";
 
-	label = "lan3";
+	label = "lan2";
 };
 
 &gsw_phy3 {
@@ -243,7 +252,7 @@
 
 	color = <LED_COLOR_ID_GREEN>;
 	function = LED_FUNCTION_LAN;
-	function-enumerator = <3>;
+	function-enumerator = <2>;
 	active-low;
 };
 
