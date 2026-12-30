@@ -87,6 +87,9 @@ define Package/apk/default/install
 
 	$(INSTALL_DIR) $(1)/etc/apk/repositories.d
 	$(INSTALL_DATA) ./files/customfeeds.list $(1)/etc/apk/repositories.d/customfeeds.list
+
+	$(INSTALL_DIR) $(1)/etc/apk/keys
+	$(INSTALL_DATA) ./files/vantage-signing.pem $(1)/etc/apk/keys/vantage-signing.pem
 endef
 
 Package/apk-mbedtls/install = $(Package/apk/default/install)
