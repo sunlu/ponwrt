@@ -87,7 +87,7 @@ define Device/gemtek_w1700k-ubi
        with the vendor bootloader with regard to the BMT/BBT partition at \
        the end of flash. A reinstall including corrected chainloader is needed.
   DEVICE_PACKAGES := airoha-en7581-mt7996-npu-firmware fitblk \
-		    kmod-hwmon-nct7802 kmod-mt7996-firmware wpad-openssl \
+		    airoha-gemtek-fan kmod-hwmon-nct7802 kmod-mt7996-firmware wpad-openssl \
 		    rtl826x-firmware rtl8261c-firmware
   UBINIZE_OPTS := -E 5
   BLOCKSIZE := 128k
@@ -115,7 +115,7 @@ define Device/gemtek_xr1710g-ubi
   DEVICE_ALT0_VARIANT := (UBI)
   DEVICE_DTS := an7581-gemtek_xr1710g-ubi
   DEVICE_PACKAGES := airoha-en7581-mt7996-npu-firmware fitblk \
-		    kmod-hwmon-nct7802 kmod-mt7996-firmware wpad-basic-mbedtls \
+		    airoha-gemtek-fan kmod-hwmon-nct7802 kmod-mt7996-firmware wpad-basic-mbedtls \
 		    rtl826x-firmware
   UBINIZE_OPTS := -E 5
   BLOCKSIZE := 128k
@@ -226,7 +226,7 @@ define Device/fiberhome_hg5582a
 	append-metadata
   DEVICE_PACKAGES := kmod-gpio-button-hotplug kmod-leds-gpio kmod-phy-maxlinear \
     kmod-airoha-paged-bosa kmod-airoha-xpon airoha-ponctl airoha-pond \
-    omcproxy luci-app-omcproxy luci-i18n-omcproxy-zh-cn luci-theme-argon \
+    rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn luci-theme-argon \
     kmod-nf-nathelper-fcc kmod-nf-nathelper-rtsp \
     kmod-slic-core kmod-an758x-zsi kmod-an758x-pcm kmod-le9641 \
     kmod-fxs-core kmod-an758x-fxs \
@@ -288,6 +288,7 @@ define Device/fiberhome_hg5585f-ct
   DEVICE_MODEL := HG5585F
   DEVICE_VARIANT := CT
   DEVICE_DTS := an7581-fiberhome-hg5585f-ct
+  DEVICE_PACKAGES += airoha-mt7916-affinity
   DEVICE_PACKAGES += kmod-phy-maxlinear
   SUPPORTED_DEVICES += fiberhome,hg5585f-ct-usb-sfp
   $(call Device/fiberhome_hg5585f-images)
@@ -299,6 +300,7 @@ define Device/fiberhome_hg5585f-cu
   DEVICE_MODEL := HG5585F
   DEVICE_VARIANT := CU
   DEVICE_DTS := an7581-fiberhome-hg5585f-cu
+  DEVICE_PACKAGES += airoha-mt7916-affinity
   SUPPORTED_DEVICES += fiberhome,hg5585f-cu-usb-sfp
   $(call Device/fiberhome_hg5585f-images)
 endef
@@ -320,6 +322,7 @@ define Device/fiberhome_hg5585f-ct-usb-sfp
   DEVICE_MODEL := HG5585F
   DEVICE_VARIANT := CT-USB-SFP
   DEVICE_DTS := an7581-fiberhome-hg5585f-ct-usb-sfp
+  DEVICE_PACKAGES += airoha-mt7916-affinity
   DEVICE_PACKAGES += kmod-phy-maxlinear
   SUPPORTED_DEVICES += fiberhome,hg5585f-ct
   $(call Device/fiberhome_hg5585f-images)
@@ -331,6 +334,7 @@ define Device/fiberhome_hg5585f-cu-usb-sfp
   DEVICE_MODEL := HG5585F
   DEVICE_VARIANT := CU-USB-SFP
   DEVICE_DTS := an7581-fiberhome-hg5585f-cu-usb-sfp
+  DEVICE_PACKAGES += airoha-mt7916-affinity
   SUPPORTED_DEVICES += fiberhome,hg5585f-cu
   $(call Device/fiberhome_hg5585f-images)
 endef
@@ -446,7 +450,7 @@ define Device/nokia_xg-040g-md-common
 	kmod-usb-ledtrig-usbport kmod-usb3 automount kmod-airoha-en7572 \
 	kmod-airoha-xpon airoha-ponctl airoha-pond \
 	kmod-iptv luci-app-iptv luci-i18n-iptv-zh-cn \
-	omcproxy luci-app-omcproxy luci-i18n-omcproxy-zh-cn \
+	rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn \
 	kmod-nf-nathelper-fcc kmod-nf-nathelper-rtsp \
 	$(AIROHA_USB_STORAGE_PACKAGES)
 endef

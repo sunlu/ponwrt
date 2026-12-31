@@ -1,5 +1,5 @@
 /etc/config/iptv
-/etc/config/omcproxy
+/etc/config/rtp2httpd
 /etc/config/network
 /etc/config/firewall
 /etc/config/voip
