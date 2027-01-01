@@ -226,8 +226,8 @@ define Device/fiberhome_hg5582a
 	append-metadata
   DEVICE_PACKAGES := kmod-gpio-button-hotplug kmod-leds-gpio kmod-phy-maxlinear \
     kmod-airoha-paged-bosa kmod-airoha-xpon airoha-ponctl airoha-pond \
-    rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn luci-theme-argon \
-    kmod-nf-nathelper-fcc kmod-nf-nathelper-rtsp \
+    luci-theme-argon \
+    kmod-nf-nathelper-rtsp \
     kmod-slic-core kmod-an758x-zsi kmod-an758x-pcm kmod-le9641 \
     kmod-fxs-core kmod-an758x-fxs \
     asterisk asterisk-chan-fxs asterisk-app-stack asterisk-app-verbose \
@@ -237,7 +237,6 @@ define Device/fiberhome_hg5582a
     asterisk-codec-alaw asterisk-codec-g722 asterisk-codec-g729 asterisk-codec-ulaw \
     asterisk-format-wav asterisk-res-musiconhold asterisk-res-rtp-asterisk \
     asterisk-sounds \
-    kmod-iptv luci-app-iptv luci-i18n-iptv-zh-cn \
     luci-app-voip luci-i18n-voip-zh-cn \
     airoha-pon-debug luci-app-pon luci-i18n-pon-zh-cn luci-app-airoha-npu \
     fitblk nand-utils ubi-utils
@@ -449,9 +448,7 @@ define Device/nokia_xg-040g-md-common
 	kmod-phy-airoha-en8811h kmod-regulator-userspace-consumer \
 	kmod-usb-ledtrig-usbport kmod-usb3 automount kmod-airoha-en7572 \
 	kmod-airoha-xpon airoha-ponctl airoha-pond \
-	kmod-iptv luci-app-iptv luci-i18n-iptv-zh-cn \
-	rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn \
-	kmod-nf-nathelper-fcc kmod-nf-nathelper-rtsp \
+	kmod-nf-nathelper-rtsp \
 	$(AIROHA_USB_STORAGE_PACKAGES)
 endef
 

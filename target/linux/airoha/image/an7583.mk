@@ -47,9 +47,7 @@ define Device/nokia_xg-040g-mf-common
 	kmod-phy-airoha-en8811h kmod-regulator-userspace-consumer \
 	kmod-usb-ledtrig-usbport kmod-usb3 automount \
 	kmod-airoha-en7572 kmod-airoha-xpon airoha-ponctl airoha-pond \
-	kmod-iptv luci-app-iptv luci-i18n-iptv-zh-cn \
-	rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn \
-	kmod-nf-nathelper-fcc kmod-nf-nathelper-rtsp \
+	kmod-nf-nathelper-rtsp \
 	$(AIROHA_USB_STORAGE_PACKAGES)
 endef
 
